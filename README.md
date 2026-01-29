@@ -1,0 +1,35 @@
+# RESTful API Activity - Genemay Saludo
+
+## Best Practices Implementation
+
+**1. Environment Variables:**
+
+- Why did we put `BASE_URI` in `.env` instead of hardcoding it?  
+- Answer:  
+We placed `BASE_URI` in the `.env` file to avoid hardcoding configuration values in the source code. This makes the application more flexible, secure, and easier to maintain because the base route can be changed without modifying the code. 
+
+
+**2. Resource Modeling:**
+
+- Why did we use plural nouns (e.g., `/dishes`) for our routes?  
+- Answer:  
+We use plural nouns because the routes represent collections of resources rather than a single item. For example, `/transactions` refers to all transaction records. This follows RESTful API conventions and makes the API easier to understand and consistent.
+
+---
+
+**3. Status Codes:**
+
+- When do we use `201 Created` vs `200 OK`?  
+- Answer:  
+We use `201 Created` when a new resource is successfully created, such as after a POST request, while the `200 OK` is used when a request is successfully processed, such as retrieving, updating, or deleting data.
+
+- Why is it important to return `404` instead of just an empty array or a generic error?  
+- Answer:
+Returning `404 Not Found` is important because it clearly tells the client that the requested resource does not exist. This improves error handling, prevents confusion, and helps developers quickly identify problems during debugging.
+
+---
+
+**4. Testing:**
+
+- (Paste a screenshot of a successful GET request here)
+
