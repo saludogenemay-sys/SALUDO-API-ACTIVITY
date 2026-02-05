@@ -1,3 +1,4 @@
+
 # RESTful API Activity - Genemay Saludo
 
 ## Best Practices Implementation
@@ -30,6 +31,35 @@ Returning `404 Not Found` is important because it clearly tells the client that 
 ---
 
 **4. Testing:**
-
 - (Paste a screenshot of a successful GET request here)
+
+### 404 Request - Retrieve All Transactions
+![404 Request](./screenshots/404/404.png)
+![404 Request](./screenshots/404/PUT-1.png)
+
+### GET Request - Retrieve All Transactions
+![GET Request](./screenshots/GET/GET.png)
+
+---
+
+## API Endpoints
+
+**Base URL:** `http://localhost:3000/api/v1/transaction`
+`http://localhost:3000/api/v1/transaction/1`,
+`http://localhost:3000/api/v1/transaction/-1`
+
+
+ GET  `/transaction`  Retrieve all transactions with optional filters |
+ POST  `/transaction`  Create a new transaction |
+ PUT  `/transaction/:id`  Update an existing transaction |
+ DELETE  `/transaction/:id`  Delete a transaction |
+
+## Running the Application
+
+```bash
+npm install
+npm run dev
+```
+
+The server will run on `http://localhost:3000` with the API base URI at `/api/v1`.
 
