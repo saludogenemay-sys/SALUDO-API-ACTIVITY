@@ -63,3 +63,7 @@ npm run dev
 
 The server will run on `http://localhost:3000` with the API base URI at `/api/v1`.
 
+"Why did I choose to Embed the [Review/Tag/Log]?"
+-I chose to embed the Tags because tags are simple labels that belong only to a transaction. They're small data and, therefore, don't need to exist as a separate collection.
+
+"Why did I choose to Reference the [Chef/User/Guest]?"I decided to reference the User table since it is probability that the user has done multiple transactions. It saves on data duplication if the user has their own table.
