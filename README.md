@@ -67,3 +67,16 @@ The server will run on `http://localhost:3000` with the API base URI at `/api/v1
 -I chose to embed the Tags because tags are simple labels that belong only to a transaction. They're small data and, therefore, don't need to exist as a separate collection.
 
 "Why did I choose to Reference the [Chef/User/Guest]?"I decided to reference the User table since it is probability that the user has done multiple transactions. It saves on data duplication if the user has their own table.
+
+1. Authentication vs Authorization:
+o What is the difference between Authentication and Authorization in our
+code?
+o Answer: Authentication verifies who the user is , while the Authorization determine what the user is allowed to do, for example only admin or manager can create a transactions, while customer or users cannot.
+2. Security (bcrypt):
+o Why did we use bcryptjs instead of saving passwords as plain text in
+MongoDB?
+o Answer: We use bcryptjs to hash passwords before storing them in the database, because the plain text passwords can be easily stolen if the database is compromised while the hashed password cannot be directly read or reversed, when a user logs in bcrytjs compares the entered password with the hashed password stored in the database to verify if they match to ensures user passwords remain protected even if the database is exposed.
+3. JWT Structure:
+o What does the protect middleware do when it receives a JWT from the
+client?
+o Answer: When the protect middleware receives a JWT from the client, it performs by checking the Authorization header to see if it contains a bearer token, and it can verifies the token using the secret key stored, and if the token is invalid or missing it returns a 401 Unauthorized error. The middleware ensures that onlt authenticated users can access protected routes. 
