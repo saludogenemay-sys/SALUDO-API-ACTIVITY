@@ -68,6 +68,49 @@ The server will run on `http://localhost:3000` with the API base URI at `/api/v1
 
 "Why did I choose to Reference the [Chef/User/Guest]?"I decided to reference the User table since it is probability that the user has done multiple transactions. It saves on data duplication if the user has their own table.
 
+# Project Name
+Hands-on Activity #4: Securing the API 
+Topic: Authentication, Validation, Authorization, RBAC, and JWT
+
+## How to Run the Project
+1. Clone the repository
+2. Install dependencies
+
+npm install
+
+3. Run the server
+
+npm run dev
+
+
+Server will run at:
+http://localhost:3000/api/v1
+
+Submission Checklist -
+1. [ ] Code runs via npm run dev with no errors. 
+PS C:\Users\Marco\Downloads\Saludo-api-activity\Saludo-api-activity> npm run dev
+
+> genemay-api-activity@1.0.0 dev
+> nodemon server.js
+
+[nodemon] 3.1.11
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,cjs,json
+[nodemon] starting `node server.js`
+[dotenv@17.2.3] injecting env (4) from .env -- tip: 🛠️  run anywhere with `dotenvx run --- yourcommand`
+Server running on port 3000
+BaseURI: http://localhost:3000/api/v1
+MongoDB Connected: ac-nn5cl7m-shard-00-00.augsgd0.mongodb.net
+
+2. [ ] Registration and Login endpoints are functional. 
+![Register Test](./screenshots/register.png)
+![Login Test](./screenshots/login.png)
+
+3. [ ] Middleware correctly blocks unauthorized users. 
+4. [ ] GitHub Repo link submitted. 
+5. [ ] README.md updated with the following answers:
+
 1. Authentication vs Authorization:
 o What is the difference between Authentication and Authorization in our
 code?
